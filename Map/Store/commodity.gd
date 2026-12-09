@@ -16,13 +16,18 @@ func _ready() -> void:
 	for i in h_box_container.get_children():
 		i = i as Control
 		i.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	LocaleManager.locale_changed.connect(_refresh_item_text)
 
 func set_item(item:Item) ->void:
 	self.item = item
 	if item != null:
 		texture.texture = item.texture
-		c_name.text = item.name
 		price.text = str(item.price)
+		_refresh_item_text(LocaleManager.current_locale)
+
+func _refresh_item_text(_locale: String) -> void:
+	if item != null:
+		c_name.text = tr(item.name)
 
 func _gui_input(event: InputEvent) -> void:
 	var ui_manager = get_node(Global.root_scene["ui_manager"])

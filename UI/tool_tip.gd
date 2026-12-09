@@ -22,8 +22,8 @@ func _process(delta: float) -> void:
 
 func set_item(item:Item) -> void:
 	if item == null : return
-	item_name.text = item.name
-	description.text = item.description
+	item_name.text = tr(item.name)
+	description.text = tr(item.description)
 	
 func adjust_tool_tip_position():
 	var pos = global_position

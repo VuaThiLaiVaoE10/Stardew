@@ -63,5 +63,5 @@ offset_left = 63.0
 offset_top = 21.0
 offset_right = 103.0
 offset_bottom = 44.0
-text = "中文中文中文"
+text = "UI_ITEM_NAME"
 vertical_alignment = 1

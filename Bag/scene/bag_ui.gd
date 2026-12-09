@@ -15,6 +15,8 @@ var items = null
 
 func _ready() -> void:	
 	initial()
+	LocaleManager.locale_changed.connect(_refresh_tab_tooltip)
+	_refresh_tab_tooltip(LocaleManager.current_locale)
 	SceneManager.level_changed.connect(initial)
 	slots = grid_container.get_children()
 	bag_system.item_changed.connect(update_slots) 
@@ -25,6 +27,8 @@ func _ready() -> void:
 		slots[slot_index].slot_click_right.connect(on_slot_click_right.bind(slot_index))
 		slots[slot_index].ctrl_slot_click.connect(on_ctrl_slot_click.bind(slot_index))
 
+func _refresh_tab_tooltip(_locale: String) -> void:
+	$BagUi/VBoxContainer/TabBar.set_tab_tooltip(0, tr("打开背包"))
 	
 func initial() -> void:
 	player = get_tree().get_first_node_in_group("Player")

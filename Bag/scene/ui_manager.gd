@@ -4,6 +4,7 @@ extends Control
 @onready var bag_ui: Control = $BagUi
 @onready var box_ui: Control = $BoxUi
 @onready var store_panel: StorePanel = $StorePanel
+@onready var store_intro: RichTextLabel = $StorePanel/RichTextLabel
 
 #bag_ui通过按e实现开关，box_ui通过点击实现打开（bag_ui同时打开），再按e则都关闭，关闭时会播放动画。
 
@@ -18,6 +19,9 @@ var store_show:bool = false:
 func _ready() -> void:
 	initial()
 	SceneManager.level_changed.connect(initial)
+	LocaleManager.locale_changed.connect(_refresh_store_text)
+	LocaleManager.locale_changed.connect(_refresh_debug_labels)
+	_refresh_debug_labels(LocaleManager.current_locale)
 	for box in boxes:#每个箱子都要连接信号
 		box.box_opened.connect(on_box_opened)
 		box.box_closed.connect(on_box_closed)
@@ -26,6 +30,7 @@ func initial() -> void:
 	boxes = get_tree().get_nodes_in_group("Boxes")
 	player = get_tree().get_first_node_in_group("Player")
 	store_panel.visible = false
+	store_intro.text = tr("STORE_INTRO")
 	bag_ui.visible = false
 	box_ui.visible = false #赋值初始状态
 
@@ -67,6 +72,16 @@ func _on_save_pressed() -> void:
 	SaveManager._save()
 	prints("save")
 
+func _refresh_store_text(_locale: String) -> void:
+	store_intro.text = tr("STORE_INTRO")
+
+func _refresh_debug_labels(_locale: String) -> void:
+	var main_scene := get_parent().get_parent()
+	main_scene.get_node("Save").text = tr("DEBUG_SAVE")
+	main_scene.get_node("Load").text = tr("DEBUG_LOAD")
+	main_scene.get_node("Seven").text = tr("DEBUG_ADVANCE_DAY")
+	main_scene.get_node("Night").text = tr("DEBUG_NIGHT")
+	main_scene.get_node("Noon").text = tr("DEBUG_NOON")
 
 func _on_load_pressed() -> void:
 	SaveManager._load()

@@ -1,0 +1,77 @@
+keys,en,vi,zh_CN
+GAME_TITLE,Stardew Valley,Thung lũng Stardew,星露谷物语
+MENU_NEW_GAME,New Game,Bắt đầu mới,新建
+MENU_LOAD,Load Game,Tải trò chơi,加载
+MENU_COOP,Co-op,Chơi hợp tác,合作
+MENU_EXIT,Exit,Thoát,退出
+LANGUAGE_LABEL,Language,Ngôn ngữ,语言
+LANGUAGE_CHINESE,Simplified Chinese,Tiếng Trung giản thể,简体中文
+LANGUAGE_ENGLISH,English,Tiếng Anh,English
+LANGUAGE_VIETNAMESE,Vietnamese,Tiếng Việt,Tiếng Việt
+DEBUG_SAVE,Save,Lưu,存档
+DEBUG_LOAD,Load,Tải,加载
+DEBUG_ADVANCE_DAY,Next day,Sang ngày tiếp theo,天数加一
+DEBUG_NIGHT,Night,Ban đêm,晚上
+DEBUG_NOON,Daytime,Ban ngày,白天
+REST_PROMPT,Are you sure you want to sleep?,Bạn có chắc muốn đi ngủ không?,确认是否要休息？
+CONFIRM,Confirm,Xác nhận,确认
+CANCEL,Cancel,Hủy,取消
+UI_PLACEABLE,Can be placed,Có thể đặt,可以放置
+UI_ITEM_NAME,Item,Vật phẩm,物品
+DIALOGUE_GREETING,"Hello, I'm Emily.","Xin chào, tôi là Emily.",你好啊，我是Emily
+STORE_INTRO,"This is Pierre's shop. It was robbed today, but I saved some melon seeds for you!","Đây là cửa hàng của Pierre. Hôm nay cửa hàng bị cướp, nhưng tôi vẫn để dành cho bạn ít hạt giống dưa!","这里是皮埃尔商店，今天被抢劫了，但我还是为你留了甜瓜种子！"
+DAY_FORMAT,Day %d,Ngày %d,第%d天
+打开背包,Open inventory,Mở túi đồ,打开背包
+星期一,Monday,Thứ Hai,星期一
+星期二,Tuesday,Thứ Ba,星期二
+星期三,Wednesday,Thứ Tư,星期三
+星期四,Thursday,Thứ Năm,星期四
+星期五,Friday,Thứ Sáu,星期五
+星期六,Saturday,Thứ Bảy,星期六
+星期天,Sunday,Chủ Nhật,星期天
+纤维,Fiber,Sợi,纤维
+可以吃,Can be eaten,Có thể ăn,可以吃
+木头,Wood,Gỗ,木头
+木材，可以合成木制物品,Wood for crafting wooden items,Gỗ để chế tạo vật phẩm bằng gỗ,木材，可以合成木制物品
+石头,Stone,Đá,石头
+这是石头，可以敲碎你的脑袋,It's a rock that can crack your skull,Đây là một hòn đá có thể làm vỡ đầu bạn,这是石头，可以敲碎你的脑袋
+书,Book,Sách,书
+这是一本可以阅读的书,This is a book you can read,Đây là một cuốn sách có thể đọc,这是一本可以阅读的书
+地板1,Floor 1,Sàn 1,地板1
+可以放置，装饰可以放置，装饰可以放置，装饰可以放置，装饰可以放置，装饰可以放置，装饰可以放置，装饰可以放置，装饰,"Placeable decoration","Đồ trang trí có thể đặt xuống",可以放置，装饰可以放置，装饰可以放置，装饰可以放置，装饰可以放置，装饰可以放置，装饰可以放置，装饰可以放置，装饰
+甜瓜,Melon,Dưa lưới,甜瓜
+香甜可口的甜瓜，可以吃,A sweet and tasty melon you can eat,Một quả dưa ngọt thơm có thể ăn,香甜可口的甜瓜，可以吃
+甜瓜种子,Melon Seeds,Hạt giống dưa,甜瓜种子
+7天生长，可以种出粉红的甜瓜,Takes 7 days to grow into a pink melon,Mất 7 ngày để phát triển thành quả dưa màu hồng,7天生长，可以种出粉红的甜瓜
+斧头,Axe,Rìu,斧头
+可以砍树,Used to chop trees,Dùng để chặt cây,可以砍树
+水壶,Watering Can,Bình tưới nước,水壶
+可以浇水，种植蔬菜,Water crops and grow vegetables,Tưới nước cho cây trồng và trồng rau,可以浇水，种植蔬菜
+稿子,Pickaxe,Cuốc chim,稿子
+可以挖石头,Used to mine rocks,Dùng để đập đá,可以挖石头
+锄头,Hoe,Cuốc,锄头
+可以锄地,Used to till soil,Dùng để xới đất,可以锄地
+喵刀,Cat Blade,Kiếm Mèo,喵刀
+来自异世界的武器,A weapon from another world,Một vũ khí đến từ thế giới khác,来自异世界的武器
+暗影焰刀,Shadowflame Blade,Kiếm Lửa Bóng Tối,暗影焰刀
+来自哥布林的国宝武器！！！,A national treasure weapon of the goblins!!!,Vũ khí báu vật quốc gia của tộc yêu tinh!!!,来自哥布林的国宝武器！！！
+烈焰激光,Flame Laser,Tia laser lửa,烈焰激光
+吞噬猛焰的力量,The power of devouring flames,Sức mạnh nuốt chửng ngọn lửa dữ dội,吞噬猛焰的力量
+镰刀,Scythe,Lưỡi hái,镰刀
+可以割草，还有杀死死神,Cuts grass and can even kill the Grim Reaper,Có thể cắt cỏ và thậm chí hạ gục Thần Chết,可以割草，还有杀死死神
+鬼妖村正,Demon Muramasa,Muramasa Quỷ,鬼妖村正
+猪,Pig,Heo,猪
+大家好！,Hello everyone!,Xin chào mọi người!,大家好！
+接下来我将展示我使用Godot复刻的星露谷物语。,"Next I'll show you my Stardew Valley recreation made with Godot.","Tiếp theo tôi sẽ giới thiệu bản tái hiện Stardew Valley bằng Godot của mình.",接下来我将展示我使用Godot复刻的星露谷物语。
+本视频分为两个部分，一部分是展示，二部分是学了一年多的心得体会以及经验分享。,"This video has two parts: a showcase followed by lessons and experience from more than a year of learning.","Video này gồm hai phần: giới thiệu sản phẩm rồi đến những bài học và kinh nghiệm sau hơn một năm học tập.",本视频分为两个部分，一部分是展示，二部分是学了一年多的心得体会以及经验分享。
+如有不足，欢迎大家的指点！！,I'd be glad to hear your feedback and suggestions!!,Mong mọi người góp ý nếu có điều gì chưa tốt!!,如有不足，欢迎大家的指点！！
+废话不多说，直接开始吧...,"Without further ado let's get started...","Không dài dòng nữa chúng ta bắt đầu nhé...",废话不多说，直接开始吧...
+接下来进入心得体会分享时刻。,Now it's time to share what I've learned.,Bây giờ là lúc chia sẻ những điều tôi đã học được.,接下来进入心得体会分享时刻。
+这个项目是我第一个独立完成的游戏项目，之前的学习是跟着视频教程完成的，因为我相信只有自己思考动手才会真正学会游戏开发。,"This is my first independently completed game project. I previously learned by following video tutorials but believe you truly learn game development by thinking and building things yourself.","Đây là dự án trò chơi đầu tiên tôi tự hoàn thành. Trước đây tôi học theo video hướng dẫn nhưng tin rằng chỉ khi tự suy nghĩ và bắt tay làm thì mới thực sự học được cách phát triển trò chơi.",这个项目是我第一个独立完成的游戏项目，之前的学习是跟着视频教程完成的，因为我相信只有自己思考动手才会真正学会游戏开发。
+这个项目实际开发周期小于两月，期间遇到了很多难点，但也学会了很多，期间有一个月的时间我并未接触Godot。,Development took less than two months. I faced many challenges and learned a lot although I spent one month away from Godot.,Thời gian phát triển thực tế chưa đến hai tháng. Tôi gặp nhiều khó khăn nhưng cũng học được nhiều điều dù có một tháng không dùng Godot.,这个项目实际开发周期小于两月，期间遇到了很多难点，但也学会了很多，期间有一个月的时间我并未接触Godot。
+因为网上关于这类视频的教程太少了，如果一个功能没有现成的解决方案，我自己又想不出来，没有及时的正反馈，这将使我放弃游戏开发。,"There are few tutorials for projects like this. When a feature has no ready-made solution and I can't figure it out the lack of timely encouragement can make me want to give up game development.","Có rất ít hướng dẫn trực tuyến cho loại dự án này. Khi không có giải pháp sẵn cho một tính năng và tôi chưa tự tìm ra việc thiếu động lực kịp thời có thể khiến tôi bỏ cuộc.",因为网上关于这类视频的教程太少了，如果一个功能没有现成的解决方案，我自己又想不出来，没有及时的正反馈，这将使我放弃游戏开发。
+我的Godot学习计划就是：学习基础、跟着一个完整的项目学习、独立思考开发，第一个游戏完成比做好更重要，即便那是一坨狗屎，而这就是我的第一个独立完成的游戏，一坨狗屎。,"My Godot learning plan is to study the basics then learn through a complete project and build independently. Finishing your first game matters more than making it perfect even if it's a mess. This is my first solo game and it is a mess.","Kế hoạch học Godot của tôi là học nền tảng rồi làm theo một dự án hoàn chỉnh và tự phát triển. Hoàn thành trò chơi đầu tiên quan trọng hơn làm nó hoàn hảo dù sản phẩm còn vụng về. Đây là trò chơi đầu tiên tôi tự làm và đúng là nó còn vụng về.",我的Godot学习计划就是：学习基础、跟着一个完整的项目学习、独立思考开发，第一个游戏完成比做好更重要，即便那是一坨狗屎，而这就是我的第一个独立完成的游戏，一坨狗屎。
+这种RPG游戏的优点是可以无限拓展玩法，起初我构建了很多想法，想构建一个星露谷和泰拉瑞亚结合的游戏，我认为我一点点做可以完成。但是这既是优点也是缺点，新手不应该一来就立下庞大的目标，而应该小目标去完成它，以巩固所学的知识。,"An RPG can expand its gameplay endlessly. I initially imagined combining Stardew Valley and Terraria and thought I could build it bit by bit. But that flexibility is also a drawback: beginners should avoid huge goals and complete smaller ones to reinforce what they've learned.","Ưu điểm của RPG là lối chơi có thể mở rộng vô hạn. Ban đầu tôi muốn kết hợp Stardew Valley và Terraria và nghĩ rằng có thể làm từng chút một. Nhưng điều đó cũng có mặt trái: người mới nên tránh mục tiêu quá lớn và hoàn thành từng mục tiêu nhỏ để củng cố kiến thức.",这种RPG游戏的优点是可以无限拓展玩法，起初我构建了很多想法，想构建一个星露谷和泰拉瑞亚结合的游戏，我认为我一点点做可以完成。但是这既是优点也是缺点，新手不应该一来就立下庞大的目标，而应该小目标去完成它，以巩固所学的知识。
+Godot这类教程又少，如果一个功能做不出来，就会陷入自我怀疑的时刻，甚至放弃Godot或者游戏开发。我期间就有放弃的想法，一直觉得自己不适合做游戏，不适合编程，大脑已经恐怖思考，我甚至想过去学Blender，我认为这对大脑要求会少一些。,"There are few Godot tutorials. When I couldn't implement a feature I sometimes doubted myself and considered quitting Godot or game development. I felt unsuited to games or programming and even thought about learning Blender because it seemed less demanding.","Hướng dẫn về Godot cũng ít. Khi không làm được một tính năng đôi lúc tôi nghi ngờ bản thân và nghĩ đến việc bỏ Godot hoặc phát triển trò chơi. Tôi từng nghĩ mình không hợp làm game hay lập trình và thậm chí định học Blender vì tưởng rằng nó đỡ đòi hỏi hơn.",Godot这类教程又少，如果一个功能做不出来，就会陷入自我怀疑的时刻，甚至放弃Godot或者游戏开发。我期间就有放弃的想法，一直觉得自己不适合做游戏，不适合编程，大脑已经恐怖思考，我甚至想过去学Blender，我认为这对大脑要求会少一些。
+但是实际上任何方面的学习，如果不加入主观思考，是很难真正学会的。并且每方面的学习都需要经过时间的沉淀，思来想去还是决定继续Godot，然后完成这个项目接下来继续其他的学习。,"It's difficult to truly learn anything without thinking for yourself and every kind of learning takes time. After thinking it over I decided to continue with Godot then finish this project and keep learning.","Thực ra rất khó học sâu bất cứ điều gì nếu không tự suy nghĩ và việc học nào cũng cần thời gian. Sau khi cân nhắc tôi quyết định tiếp tục với Godot rồi hoàn thành dự án này và tiếp tục học hỏi.",但是实际上任何方面的学习，如果不加入主观思考，是很难真正学会的。并且每方面的学习都需要经过时间的沉淀，思来想去还是决定继续Godot，然后完成这个项目接下来继续其他的学习。
+以上就是我作为一个普通人（没有天赋）学习Godot一年多以来的相关分享，感谢大家的收看。,"That's my experience learning Godot for more than a year as an ordinary person without special talent. Thanks for watching.","Đó là những chia sẻ sau hơn một năm học Godot của một người bình thường không có năng khiếu đặc biệt. Cảm ơn mọi người đã theo dõi.",以上就是我作为一个普通人（没有天赋）学习Godot一年多以来的相关分享，感谢大家的收看。

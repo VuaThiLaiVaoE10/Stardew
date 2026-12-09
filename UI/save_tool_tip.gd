@@ -1,5 +1,6 @@
 extends Control
 
+@onready var prompt: Label = $MarginContainer/VBoxContainer/Label
 @onready var ok: Button = $MarginContainer/VBoxContainer/Ok
 @onready var cancel: Button = $MarginContainer/VBoxContainer/Cancel
 
@@ -9,7 +10,14 @@ func _ready() -> void:
 	tween.tween_property(self,"global_position",Vector2(0,424),0.5)
 	ok.pressed.connect(ok_pressed)
 	cancel.pressed.connect(cancel_pressed)
-	
+	LocaleManager.locale_changed.connect(_refresh_text)
+	_refresh_text(LocaleManager.current_locale)
+
+func _refresh_text(_locale: String) -> void:
+	prompt.text = tr("REST_PROMPT")
+	ok.text = tr("CONFIRM")
+	cancel.text = tr("CANCEL")
+
 func ok_pressed() -> void:
 	SaveManager._save()
 	
