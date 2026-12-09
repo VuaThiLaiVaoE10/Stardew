@@ -84,8 +84,8 @@ func _refresh_debug_labels(_locale: String) -> void:
 	main_scene.get_node("MainCanvasLayer/Noon").text = tr("DEBUG_NOON")
 
 func _on_load_pressed() -> void:
-	SaveManager._load()
-	prints("load")
+	if await SaveManager._load():
+		prints("load")
 
 
 func _on_seven_pressed() -> void:

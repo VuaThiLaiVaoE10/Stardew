@@ -23,19 +23,29 @@ func _ready() -> void:
 func on_level_changed() -> void:
 	player = get_tree().get_first_node_in_group("Player")
 
-func load_main_scene() -> void:
-	if get_tree().root.has_node(main_scene_level_root): return
+func load_main_scene() -> bool:
+	if get_tree().root.has_node(main_scene_level_root):
+		return true
 	
-	var main_scene :Node2D= load(main_scene_path).instantiate()
-	if main_scene != null:
-		get_tree().root.add_child(main_scene)
-		level_changed.emit()
+	var packed_scene := load(main_scene_path) as PackedScene
+	if packed_scene == null:
+		push_error("Could not load main scene: %s" % main_scene_path)
+		return false
+	var main_scene := packed_scene.instantiate() as Node2D
+	if main_scene == null:
+		push_error("Could not instantiate main scene: %s" % main_scene_path)
+		return false
+	get_tree().root.add_child(main_scene)
+	level_changed.emit()
+	return true
 
-func change_level(target_level:String,spawn_pos_name:String) -> void:
+func change_level(target_level:String,spawn_pos_name:String,save_current:bool = true) -> void:
 	## {Farm,MyHouse}
 	var scene_path = level_scenes.get(target_level)
 	if scene_path == null : return
 	var target_scene = load(scene_path).instantiate()
+	if save_current:
+		SaveManager.cache_current_level()
 	
 	var main_scene = get_tree().root.get_node(main_scene_level_root)#通过绝对路径获取节点
 	if main_scene == null : return
@@ -54,6 +64,8 @@ func change_level(target_level:String,spawn_pos_name:String) -> void:
 	#SaveManager._load()
 	level_changed.emit()
 	set_spawn_position(spawn_pos_name)
+	await get_tree().process_frame
+	SaveManager.restore_level(target_level)
 	
 func set_spawn_position(spawn_pos_name:String) -> void:
 	var spawn_poss = get_tree().get_nodes_in_group("SpawnPosition")

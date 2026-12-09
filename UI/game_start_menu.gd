@@ -61,11 +61,24 @@ func _on_language_selected(index: int) -> void:
 		_refresh_localized_text()
 
 func _on_create_pressed() -> void:
-	pass # Replace with function body.
+	if not SceneManager.load_main_scene():
+		return
+	TimeSystem.reset_time()
+	queue_free()
 
 
 func _on_load_pressed() -> void:
-	SceneManager.load_main_scene()
+	if not SaveManager.has_save():
+		push_warning("No saved game exists.")
+		return
+	if not SceneManager.load_main_scene():
+		return
+	await get_tree().process_frame
+	if not await SaveManager._load():
+		var main_scene := get_tree().root.get_node_or_null("MainScene")
+		if main_scene:
+			main_scene.queue_free()
+		return
 	queue_free()
 
 func _on_coop_pressed() -> void:

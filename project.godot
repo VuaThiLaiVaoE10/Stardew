@@ -14,7 +14,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 [application]
 
-config/name="Stardew"
+config/name="Stardew Valley"
 run/main_scene="uid://3xejacmgjon6"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 boot_splash/image="uid://d5pvy0mjih63"
