@@ -8,8 +8,8 @@ extends CanvasLayer
 @onready var exit: Button = %Exit
 @onready var language_selector: OptionButton = %LanguageSelector
 
-const LANGUAGES := ["zh_CN", "en", "vi"]
-const LANGUAGE_LABELS := ["LANGUAGE_CHINESE", "LANGUAGE_ENGLISH", "LANGUAGE_VIETNAMESE"]
+const LANGUAGES := ["vi", "en"]
+const LANGUAGE_LABELS := ["LANGUAGE_VIETNAMESE", "LANGUAGE_ENGLISH"]
 
 @export var bg_music1:AudioStream
 
