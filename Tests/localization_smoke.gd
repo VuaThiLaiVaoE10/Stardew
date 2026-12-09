@@ -26,7 +26,13 @@ func _run_localization_checks() -> void:
 	var menu_passed: bool = selector.item_count == 2 \
 		and selector.get_item_text(0) == "Tiếng Việt" \
 		and selector.get_item_text(1) == "Tiếng Anh" \
-		and menu.get_node("Control/Title").text == "Thung lũng Stardew"
+		and menu.get_node("Control/Title") is Label \
+		and menu.get_node("Control/Title").text == "Thung lũng Stardew" \
+		and menu.get_node("Control/Buttons/HBoxContainer/Create") is Button \
+		and menu.get_node("Control/Buttons/HBoxContainer/Load") is Button \
+		and menu.get_node("Control/Buttons/HBoxContainer/Coop") is Button \
+		and menu.get_node("Control/Buttons/HBoxContainer/Exit") is Button \
+		and menu.find_children("*", "TextureButton", true, false).is_empty()
 	menu.call("_on_language_selected", 1)
 	var english_option_passed: bool = menu.get_node("Control/Title").text == "Stardew Valley"
 	menu.call("_on_language_selected", 0)
