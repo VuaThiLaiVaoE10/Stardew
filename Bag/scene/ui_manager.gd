@@ -77,11 +77,11 @@ func _refresh_store_text(_locale: String) -> void:
 
 func _refresh_debug_labels(_locale: String) -> void:
 	var main_scene := get_parent().get_parent()
-	main_scene.get_node("Save").text = tr("DEBUG_SAVE")
-	main_scene.get_node("Load").text = tr("DEBUG_LOAD")
-	main_scene.get_node("Seven").text = tr("DEBUG_ADVANCE_DAY")
-	main_scene.get_node("Night").text = tr("DEBUG_NIGHT")
-	main_scene.get_node("Noon").text = tr("DEBUG_NOON")
+	main_scene.get_node("MainCanvasLayer/Save").text = tr("DEBUG_SAVE")
+	main_scene.get_node("MainCanvasLayer/Load").text = tr("DEBUG_LOAD")
+	main_scene.get_node("MainCanvasLayer/Seven").text = tr("DEBUG_ADVANCE_DAY")
+	main_scene.get_node("MainCanvasLayer/Night").text = tr("DEBUG_NIGHT")
+	main_scene.get_node("MainCanvasLayer/Noon").text = tr("DEBUG_NOON")
 
 func _on_load_pressed() -> void:
 	SaveManager._load()
