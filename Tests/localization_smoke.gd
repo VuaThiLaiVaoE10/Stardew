@@ -23,18 +23,36 @@ func _run_localization_checks() -> void:
 	root.add_child(menu)
 	await process_frame
 	var selector: OptionButton = menu.get_node("Control/LanguageSelector")
+	var menu_title: TextureRect = menu.get_node("Control/Title")
+	var menu_create: TextureButton = menu.get_node("Control/Buttons/HBoxContainer/Create")
+	var menu_load: TextureButton = menu.get_node("Control/Buttons/HBoxContainer/Load")
+	var menu_coop: TextureButton = menu.get_node("Control/Buttons/HBoxContainer/Coop")
+	var menu_exit: TextureButton = menu.get_node("Control/Buttons/HBoxContainer/Exit")
 	var menu_passed: bool = selector.item_count == 2 \
 		and selector.get_item_text(0) == "Tiếng Việt" \
 		and selector.get_item_text(1) == "Tiếng Anh" \
-		and menu.get_node("Control/Title") is Label \
-		and menu.get_node("Control/Title").text == "Thung lũng Stardew" \
-		and menu.get_node("Control/Buttons/HBoxContainer/Create") is Button \
-		and menu.get_node("Control/Buttons/HBoxContainer/Load") is Button \
-		and menu.get_node("Control/Buttons/HBoxContainer/Coop") is Button \
-		and menu.get_node("Control/Buttons/HBoxContainer/Exit") is Button \
-		and menu.find_children("*", "TextureButton", true, false).is_empty()
+		and menu_title is TextureRect \
+		and menu_title.texture.resource_path == "res://Art/StardewValley/loose_sprite/logo.png" \
+		and menu_create is TextureButton \
+		and menu_load is TextureButton \
+		and menu_coop is TextureButton \
+		and menu_exit is TextureButton \
+		and menu_create.texture_normal is AtlasTexture \
+		and menu_create.texture_normal.region.size == Vector2(74, 57) \
+		and menu_load.texture_normal is AtlasTexture \
+		and menu_coop.texture_normal is AtlasTexture \
+		and menu_exit.texture_normal is AtlasTexture
+	var create_normal: AtlasTexture = menu_create.texture_normal
+	var create_pressed: AtlasTexture = menu_create.texture_pressed
+	var create_hover: AtlasTexture = menu_create.texture_hover
+	menu_passed = menu_passed \
+		and create_normal.atlas.resource_path == "res://Art/mini_games/menu_art_vi.png" \
+		and create_normal.region == Rect2(0, 1, 74, 57) \
+		and create_pressed.region == Rect2(0, 0, 74, 58) \
+		and create_hover.region == Rect2(0, 58, 74, 58)
 	menu.call("_on_language_selected", 1)
-	var english_option_passed: bool = menu.get_node("Control/Title").text == "Stardew Valley"
+	var english_option_passed: bool = selector.selected == 1 \
+		and menu_create.texture_normal.atlas.resource_path == "res://Art/mini_games/menu_art_en.png"
 	menu.call("_on_language_selected", 0)
 
 	var main_scene: Node = load("res://Main/MainScene.tscn").instantiate()
