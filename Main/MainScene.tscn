@@ -11,12 +11,12 @@ y_sort_enabled = true
 
 [node name="TimeColor" parent="." instance=ExtResource("1_1whlm")]
 
-[node name="Drops" type="Node2D" parent="."]
-
 [node name="Levels" type="Node2D" parent="."]
 y_sort_enabled = true
 
 [node name="Farm" parent="Levels" instance=ExtResource("2_5y2uu")]
+
+[node name="Drops" type="Node2D" parent="Levels"]
 
 [node name="Player" parent="." instance=ExtResource("2_mg2r4")]
 position = Vector2(2505, 360)
@@ -46,35 +46,35 @@ offset_left = 1225.0
 offset_top = 272.0
 offset_right = 1265.0
 offset_bottom = 303.0
-text = "存档"
+text = "DEBUG_SAVE"
 
 [node name="Load" type="Button" parent="MainCanvasLayer"]
 offset_left = 1225.0
 offset_top = 316.0
 offset_right = 1265.0
 offset_bottom = 347.0
-text = "加载"
+text = "DEBUG_LOAD"
 
 [node name="Seven" type="Button" parent="MainCanvasLayer"]
 offset_left = 1200.0
 offset_top = 363.0
 offset_right = 1272.0
 offset_bottom = 397.0
-text = "天数加一"
+text = "DEBUG_ADVANCE_DAY"
 
 [node name="Night" type="Button" parent="MainCanvasLayer"]
 offset_left = 1228.0
 offset_top = 415.0
 offset_right = 1268.0
 offset_bottom = 446.0
-text = "晚上"
+text = "DEBUG_NIGHT"
 
 [node name="Noon" type="Button" parent="MainCanvasLayer"]
 offset_left = 1230.0
 offset_top = 460.0
 offset_right = 1270.0
 offset_bottom = 491.0
-text = "白天"
+text = "DEBUG_NOON"
 
 [connection signal="pressed" from="MainCanvasLayer/Save" to="MainCanvasLayer/UIManager" method="_on_save_pressed"]
 [connection signal="pressed" from="MainCanvasLayer/Load" to="MainCanvasLayer/UIManager" method="_on_load_pressed"]

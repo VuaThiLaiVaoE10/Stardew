@@ -61,7 +61,7 @@ size_flags_vertical = 4
 layout_mode = 2
 current_tab = 0
 tab_count = 1
-tab_0/tooltip = "打开背包"
+tab_0/tooltip = ""
 tab_0/icon = SubResource("AtlasTexture_myt65")
 tab_0/disabled = true
 

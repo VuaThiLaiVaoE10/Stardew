@@ -68,7 +68,7 @@ mouse_filter = 1
 theme_override_colors/default_color = Color(0.477308, 0.148851, 1.44392e-07, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/normal_font_size = 24
-text = "你好啊，我是Emily"
+text = "DIALOGUE_GREETING"
 
 [node name="Portaits" type="TextureRect" parent="."]
 layout_mode = 0

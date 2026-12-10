@@ -19,8 +19,10 @@ func get_save_data() -> Array[PackedScene]:
 	
 func set_save_data(nodes:Array[PackedScene]) -> void:
 	var parent = get_parent()
-	#for child in parent.get_children():
-		#child.queue_free()
+	for child in parent.get_children():
+		if child != self:
+			parent.remove_child(child)
+			child.free()
 	for child in nodes:
 		var pack_node = child.instantiate()
 		parent.add_child(pack_node)

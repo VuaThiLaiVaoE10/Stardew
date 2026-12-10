@@ -42,6 +42,12 @@ func set_initial_time() -> void: #
 	var initial_total_minutes = initial_day * MINUTES_PER_DAY + (initial_hour * MINUTES_PER_HOUR) + initial_minute #初始的游戏中总分钟数
 	time = initial_total_minutes * GAME_MINUTE_DURATION #这个常量害人不浅
 
+func reset_time() -> void:
+	current_minute = -1
+	current_day = -1
+	set_initial_time()
+	recalculate_time()
+
 func recalculate_time() -> void: #这个函数的目的是从当前的 time 值（累计的虚拟游戏时间）计算出具体的“游戏时间”，包括天数、小时和分钟。
 	var total_minutes:int = int(time / GAME_MINUTE_DURATION) #游戏中的虚拟分钟数，它将累计的 time 值除以 GAME_MINUTE_DURATION 来转换成“游戏分钟”单位。
 	var current_day_minutes:int = int(total_minutes % MINUTES_PER_DAY) #当天总分钟数

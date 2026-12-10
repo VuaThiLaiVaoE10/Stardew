@@ -1,6 +1,9 @@
 extends Node2D
 class_name FallObjectComponent
 
+const PICKUP_DISTANCE := 15.0
+const PICKUP_SPEED := 240.0
+
 @onready var sprite_2d: Sprite2D = $Sprite2D
 @onready var area_2d: Area2D = $Area2D
 @onready var collision_shape_2d: CollisionShape2D = $Area2D/CollisionShape2D
@@ -21,6 +24,10 @@ var t:float = 0.0 #曲线进展（0代表初始位置）
 
 func _ready() -> void:
 	player = get_tree().get_first_node_in_group("Player")
+	var drops_path: String = Global.root_scene.get("drops", "")
+	var drops := get_node_or_null(drops_path) as Node2D if not drops_path.is_empty() else null
+	if drops != null and get_parent() != drops:
+		reparent(drops, true)
 	area_2d.body_entered.connect(on_body_entered)
 	set_physics_process(false)
 	collision_shape_2d.disabled = true
@@ -36,14 +43,20 @@ func _physics_process(delta: float) -> void:
 	position = position.bezier_interpolate(p0,p1,p2,t) #贝塞尔曲线函数，也可以用下面自定义的
 	
 func _process(delta: float) -> void:
-	if body_in_area:
-		var tween = create_tween()
-		tween.tween_property(self,"global_position",player.global_position,0.5)
-		if player.global_position.distance_to(global_position) <= 15.0:
-			tween.tween_property(self,"global_position",player.global_position,0.5)
-			queue_free()
-			player.bag_system.add_item(item)
-			player.get_item.emit(item)
+	if not body_in_area:
+		return
+	if not is_instance_valid(player):
+		player = get_tree().get_first_node_in_group("Player")
+	if not is_instance_valid(player):
+		return
+
+	var player_position := player.global_position
+	if global_position.distance_to(player_position) <= PICKUP_DISTANCE:
+		player.bag_system.add_item(item)
+		player.get_item.emit(item)
+		queue_free()
+		return
+	global_position = global_position.move_toward(player_position, PICKUP_SPEED * delta)
 	
 func on_body_entered(body:Node2D) -> void: #移向玩家
 	if body is Player:

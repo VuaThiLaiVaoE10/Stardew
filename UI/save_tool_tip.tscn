@@ -52,7 +52,7 @@ layout_mode = 2
 [node name="Label" type="Label" parent="MarginContainer/VBoxContainer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "确认是否要休息？"
+text = "REST_PROMPT"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -61,7 +61,7 @@ custom_minimum_size = Vector2(1200, 60)
 layout_mode = 2
 theme_type_variation = &"OKButton"
 theme_override_font_sizes/font_size = 40
-text = "确认"
+text = "CONFIRM"
 icon_alignment = 1
 expand_icon = true
 
@@ -70,6 +70,6 @@ custom_minimum_size = Vector2(1200, 60)
 layout_mode = 2
 theme_type_variation = &"OKButton"
 theme_override_font_sizes/font_size = 40
-text = "取消"
+text = "CANCEL"
 icon_alignment = 1
 expand_icon = true
