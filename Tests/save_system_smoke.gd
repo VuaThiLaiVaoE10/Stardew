@@ -18,11 +18,11 @@ func _test_save_round_trip() -> void:
 	_check(scene_manager.load_main_scene(), "Main gameplay scene loads for save test")
 	await process_frame
 
-	var player := root.get_node("MainScene/Player") as Player
+	var player: Node = root.get_node("MainScene/Player")
 	var time_system := root.get_node("TimeSystem")
 	var save_manager := root.get_node("SaveManager")
-	var inventory: InventorySystem = player.bag_system
-	var bag_ui := root.get_node("MainScene/MainCanvasLayer/UIManager/BagUi")
+	var inventory: Variant = player.get("bag_system")
+	var bag_ui: Node = root.get_node("MainScene/MainCanvasLayer/UIManager/BagUi")
 	var farm_marker := Node2D.new()
 	farm_marker.name = "SaveSmokeMarker"
 	root.get_node("MainScene/Levels/Farm/Crops").add_child(farm_marker)
@@ -31,7 +31,7 @@ func _test_save_round_trip() -> void:
 	time_system.reset_time()
 	player.global_position = Vector2(2200, 500)
 	var saved_time: float = time_system.time
-	var saved_position := player.global_position
+	var saved_position: Vector2 = player.global_position
 	var save_succeeded: bool = save_manager._save(save_path)
 
 	time_system.time += 1.0
@@ -40,7 +40,7 @@ func _test_save_round_trip() -> void:
 	_check(save_succeeded and load_succeeded, "Save data round-trips through SaveManager")
 	_check(is_equal_approx(time_system.time, saved_time), "Saved game clock is restored")
 	_check(player.global_position == saved_position, "Saved player position is restored")
-	_check(player.bag_system == inventory and bag_ui.bag_system == inventory, "Loading preserves live inventory UI references")
+	_check(player.get("bag_system") == inventory and bag_ui.get("bag_system") == inventory, "Loading preserves live inventory UI references")
 	await scene_manager.change_level("Farm", "MyHouse", true)
 	_check(
 		root.get_node_or_null("MainScene/Levels/Farm/Crops/SaveSmokeMarker") != null,

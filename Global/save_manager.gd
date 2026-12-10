@@ -18,7 +18,7 @@ func _get_save_components() -> Array[SaveComponent]:
 	return save_components
 
 func _capture_current_level() -> Array[PackedScene]:
-	var current_level := SceneManager.get_current_level()
+	var current_level: Node2D = SceneManager.get_current_level()
 	var nodes: Array[PackedScene] = []
 	if current_level == null:
 		return nodes
@@ -55,7 +55,7 @@ func _save(save_path: String = SAVE_PATH) -> bool:
 	save_data.player_inventory = player.bag_system
 	save_data.game_time = TimeSystem.time
 	save_data.player_position = player.global_position
-	var current_level := SceneManager.get_current_level()
+	var current_level: Node2D = SceneManager.get_current_level()
 	if current_level != null:
 		save_data.current_level = current_level.name
 	save_data.has_game_state = true
