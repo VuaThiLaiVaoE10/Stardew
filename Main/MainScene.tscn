@@ -11,12 +11,12 @@ y_sort_enabled = true
 
 [node name="TimeColor" parent="." instance=ExtResource("1_1whlm")]
 
-[node name="Drops" type="Node2D" parent="."]
-
 [node name="Levels" type="Node2D" parent="."]
 y_sort_enabled = true
 
 [node name="Farm" parent="Levels" instance=ExtResource("2_5y2uu")]
+
+[node name="Drops" type="Node2D" parent="Levels"]
 
 [node name="Player" parent="." instance=ExtResource("2_mg2r4")]
 position = Vector2(2505, 360)

@@ -175,6 +175,7 @@ _data = {
 
 [node name="Trees" type="StaticBody2D"]
 position = Vector2(0, -6)
+y_sort_enabled = true
 collision_layer = 2
 script = ExtResource("1_jn5ly")
 fall_objects = Array[ExtResource("2_isdqs")]([SubResource("Resource_nrnh3")])
